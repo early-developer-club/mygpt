@@ -1,0 +1,17 @@
+# FastAPI - Backend web framework
+fastapi==0.115.5
+
+# Uvicorn - ASGI server for FastAPI
+uvicorn==0.34.0
+
+# Pydantic Settings - Environment variable management
+pydantic-settings==2.6.1
+
+# HTTP client library - For calling Ollama API
+httpx==0.28.1
+
+# CORS support - Allow Next.js to call API
+python-multipart==0.0.18
+
+# Environment variable loading - Load .env file
+python-dotenv==1.0.1
